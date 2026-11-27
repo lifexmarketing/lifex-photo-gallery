@@ -1,0 +1,10 @@
+# Local backups of old template versions (history lives in git)
+templates/*-1.0.*.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.zip

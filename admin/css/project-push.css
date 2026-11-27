@@ -1,0 +1,60 @@
+/* LXPG — Project Push panel (injected into ACF gallery side panel) */
+
+.lxpg-push-panel {
+    margin: 16px 0 0;
+    padding: 12px 14px 14px;
+    border-top: 2px solid #2271b1;
+    background: #f6f7f7;
+}
+
+.lxpg-push-heading {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #2271b1;
+    margin: 0 0 10px;
+}
+
+/* Tighten the standard lxpg-field spacing inside the narrow side panel */
+.lxpg-push-panel .lxpg-field {
+    margin-bottom: 12px;
+}
+
+.lxpg-push-panel .lxpg-field-label {
+    margin-bottom: 4px;
+}
+
+/* Chip labels can be a bit narrower in the constrained side panel */
+.lxpg-push-panel .lxpg-chip-label {
+    max-width: 130px;
+}
+
+/* ── Read-only location display ───────────────────────────────── */
+
+.lxpg-push-location-val {
+    display: inline-block;
+    font-size: 13px;
+    color: #1d2327;
+}
+
+/* ── Actions row ──────────────────────────────────────────────── */
+
+.lxpg-push-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+}
+
+/* ── Status messages ──────────────────────────────────────────── */
+
+.lxpg-push-status {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.lxpg-push-status--ok  { color: #1a7e3b; }
+.lxpg-push-status--err { color: #d63638; }
+.lxpg-push-status--in  { color: #2271b1; }
